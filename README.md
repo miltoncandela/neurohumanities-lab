@@ -7,26 +7,26 @@ Pre-processed DEAP data was processed through `python` scripts, models were fitt
 responses were streamed via `python-osc` over Wi-Fi using `UDP`, while video and audio feedback leveraged 
 [TouchDesigner](https://derivative.ca/) and [Pure Data](https://puredata.info/), respectively.
 
-8-Channel EEG emotion model based on the DEAP dataset (2024_Frontiers):
+8-Channel EEG emotion recognition model based on the DEAP dataset (2024_Frontiers):
 > Blanco-Rios MA, Candela-Leal MO, Orozco-Romo C, Remis-Serna P, Velez-Saboya CS, Lozoya-Santos JJ, Cebral-Loureda M, & Ramirez-Moreno MA (2024)<br>
 > **Real-time EEG-based Emotion Recognition for Neurohumanities: Perspectives from Principal Component Analysis and Tree-based Algorithms**<br>
 > Frontiers in Human Neuroscience, 18, 1319574. https://doi.org/10.3389/fnhum.2024.1319574
 
 Leveraging the interactive semi-immersive environment, we evaluated its influence on:
 
-Dance improvisation through neural (EEG) responses and kinematic trajectories (2026_EDUCON)
+1. Dance improvisation through neural (EEG) responses and kinematic trajectories (2026_EDUCON)
 > Candela MO, Wong-Cantu CG, Arceo A, Velez-Saboya CS, Felix-Herran LC, Tudon-Martinez JC, Lozoya-Santos JJ, Cebral-Loureda M, & Ramirez-Moreno MA (2026)<br>
 > **Toward Emotionally Adaptive Learning Spaces: Brain-Body Engagement in Immersive Dance Improvisation**<br>
 > Proceedings of 17th IEEE EDUCON. https://doi.org/10.1109/EDUCON67543.2026.11574191
 
-Multidimensional fear through neurophysiological (EEG + HRV/EDA) responses (2026_Frontiers)
+2. Multidimensional fear through neurophysiological (EEG + HRV/EDA) responses (2026_Frontiers)
 > Candela MO, Calderón-Gurubel JE, Ortiz-Espinoza AA, Elizondo-Garcia J, Vélez-Saboyá CS, Lozoya-Santos JJ, Rodriguez-Sanchez I, Cebral-Loureda M, Ramírez-Moreno MA (2026) <br> 
 > **Are you Afraid? Neurophysiological and Autonomic Responses to Fear in a Semi-Immersive Interactive Environment**<br>
 > Frontiers in Systems Neuroscience, 20, 1908489. https://doi.org/10.3389/fnsys.2026.1908489
 
 ## Data
-Raw data for `2026_EDUCON` and `2026_Frontiers` is available upon reasonable request.
-`2024_Frontiers` raw data is from the [DEAP](https://www.eecs.qmul.ac.uk/mmv/datasets/deap/download.html) dataset.
+Raw data for `2026_EDUCON` and `2026_Frontiers` is available upon reasonable request.<br>
+Raw data for `2024_Frontiers` is publicly available as the [DEAP](https://www.eecs.qmul.ac.uk/mmv/datasets/deap/download.html) dataset.
 
 ## Citation
 If you find anything useful in the journal articles, conference proceedings, or repository, please consider citing:
@@ -58,7 +58,7 @@ EEG + acceleration of dance improvisation in immersive environments (2026_EDUCON
   pages = {1–5}
 }
 
-8-Channel EEG emotion model based on DEAP dataset (2024_Frontiers):
+8-Channel EEG emotion recognition model based on DEAP dataset (2024_Frontiers):
 @article{BlancoRos2024,
   title = {Real-time EEG-based emotion recognition for neurohumanities: perspectives from principal component analysis and tree-based algorithms},
   volume = {18},
