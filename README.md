@@ -1,4 +1,4 @@
-# facial-behavior-dms
+# neurohumanities-lab
 
 Leveraging the [DEAP](https://www.eecs.qmul.ac.uk/mmv/datasets/deap/download.html) dataset to train a ML model that 
 predicts continuous emotions (valence, arousal, dominance), paired with a [OpenBCI](https://openbci.com/) EEG headset
@@ -11,6 +11,8 @@ responses were streamed via `python-osc` over Wi-Fi using `UDP`, while video and
 > Blanco-Rios MA, Candela-Leal MO, Orozco-Romo C, Remis-Serna P, Velez-Saboya CS, Lozoya-Santos JJ, Cebral-Loureda M, & Ramirez-Moreno MA (2024)<br>
 > **Real-time EEG-based Emotion Recognition for Neurohumanities: Perspectives from Principal Component Analysis and Tree-based Algorithms**<br>
 > Frontiers in Human Neuroscience, 18, 1319574. https://doi.org/10.3389/fnhum.2024.1319574
+
+---
 
 Leveraging the interactive semi-immersive environment, we evaluated its influence on:
 
