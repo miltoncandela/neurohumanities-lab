@@ -19,7 +19,7 @@ Leveraging the interactive semi-immersive environment, we evaluated its influenc
 1. Dance improvisation through neural (EEG) responses and kinematic trajectories (2026_EDUCON)
 > Candela MO, Wong-Cantu CG, Arceo A, Velez-Saboya CS, Felix-Herran LC, Tudon-Martinez JC, Lozoya-Santos JJ, Cebral-Loureda M, & Ramirez-Moreno MA (2026)<br>
 > **Toward Emotionally Adaptive Learning Spaces: Brain-Body Engagement in Immersive Dance Improvisation**<br>
-> Proceedings of 17th IEEE EDUCON. https://doi.org/10.1109/EDUCON67543.2026.11574191
+> Proceedings of the 17th IEEE EDUCON. https://doi.org/10.1109/EDUCON67543.2026.11574191
 
 2. Multidimensional fear through neurophysiological (EEG + HRV/EDA) responses (2026_Frontiers)
 > Candela MO, Calderón-Gurubel JE, Ortiz-Espinoza AA, Elizondo-Garcia J, Vélez-Saboyá CS, Lozoya-Santos JJ, Rodriguez-Sanchez I, Cebral-Loureda M, Ramírez-Moreno MA (2026) <br> 
